@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # MOMM-RFT
 
 This repository contains the source code for the Methane-Ozone Mortality Model - Reduced Form Tool (MOMM-RFT), described in <a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023EF003853"><i>McDuffie et al. (2023)</i></a>
